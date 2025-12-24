@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Art Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌸 Flower Art Gallery</h1>
+    <p>Explore beautiful flower art collections</p>
+    <button class="cart-btn" onclick="showCart()">🛒 Cart</button>
+</header>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search flower art..." onkeyup="searchBrand()">
+</div>
+
+<section class="brand-section">
+<div class="brand-container">
+
+<div class="brand-card">
+    <img src="images/flower1.jpg">
+    <h3>Rose Blossom</h3>
+    <p>Classic red rose art</p>
+    <h4>₹1,200</h4>
+    <button onclick="addToCart('Rose Blossom', 1200)">Add to Cart</button>
+</div>
+<div class="brand-card">
+    <img src="images/flower2.jpg">
+    <h3>Sunflower Glow</h3>
+    <p>Bright sunflower artwork</p>
+    <h4>₹1,000</h4>
+    <button onclick="addToCart('Sunflower Glow', 1000)">Add to Cart</button>
+</div>
+
+<div class="brand-card">
+    <img src="images/flower3.jpg">
+    <h3>Lotus Peace</h3>
+    <p>Spiritual lotus painting</p>
+    <h4>₹1,500</h4>
+    <button onclick="addToCart('Lotus Peace', 1500)">Add to Cart</button>
+</div>
+
+<div class="brand-card">
+    <img src="images/flower4.jpg">
+    <h3>Tulip Garden</h3>
+    <p>Colorful tulip art</p>
+    <h4>₹1,300</h4>
+    <button onclick="addToCart('Tulip Garden', 1300)">Add to Cart</button>
+</div>
+
+<div class="brand-card">
+    <img src="images/flower5.jpg">
+    <h3>Orchid Elegance</h3>
+    <p>Luxury orchid artwork</p>
+    <h4>₹1,800</h4>
+    <button onclick="addToCart('Orchid Elegance', 1800)">Add to Cart</button>
+</div>
+
+<div class="brand-card">
+    <img src="images/flower6.jpg">
+    <h3>Lavender Calm</h3>
+    <p>Relaxing lavender art</p>
+    <h4>₹1,100</h4>
+    <button onclick="addToCart('Lavender Calm', 1100)">Add to Cart</button>
+</div>
+
+<div class="brand-card">
+    <img src="images/flower7.jpg">
+    <h3>Daisy Smile</h3>
+    <p>Fresh daisy artwork</p>
+    <h4>₹900</h4>
+    <button onclick="addToCart('Daisy Smile', 900)">Add to Cart</button>
+</div>
+
+<div class="brand-card">
+    <img src="images/flower8.jpg">
+    <h3>Cherry Bloom</h3>
+    <p>Japanese cherry blossom</p>
+    <h4>₹1,700</h4>
+    <button onclick="addToCart('Cherry Bloom', 1700)">Add to Cart</button>
+</div>
+
+<div class="brand-card">
+    <img src="images/flower9.jpg">
+    <h3>Water Lily</h3>
+    <p>Peaceful water lily art</p>
+    <h4>₹1,400</h4>
+    <button onclick="addToCart('Water Lily', 1400)">Add to Cart</button>
+</div>
+
+<div class="brand-card">
+    <img src="images/flower10.jpg">
+    <h3>Wildflower Mix</h3>
+    <p>Colorful wildflower art</p>
+    <h4>₹1,250</h4>
+    <button onclick="addToCart('Wildflower Mix', 1250)">Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<!-- Cart -->
+<div id="cartBox" class="cart-box">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <h3 id="totalPrice"></h3>
+    <button onclick="placeOrder()">Place Order</button>
+</div>
+
+<footer>
+    <p>© 2025 Flower Art Gallery</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
